@@ -1,0 +1,8 @@
+config.json
+app/gen/
+app/build/
+app/classes/
+app/dexout/
+app/keystore.jks
+download/
+*.log
